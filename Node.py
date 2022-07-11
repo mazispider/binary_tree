@@ -9,7 +9,7 @@ class Node:
                 self.left = Node(val)
             else:
                 self.left.insert(val)
-        else:
+        elif(self._val < val):
             if self.right == None:
                 self.right = Node(val)
             else:
